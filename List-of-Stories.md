@@ -1,0 +1,10 @@
+## Stories
+
+- [**The Lottery**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Jackson%2C%20Shirley/Lottery%2C%20The) — Shirley Jackson (1948)  
+- [**The Veldt**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Bradbury%2C%20Ray/Veldt%2C%20The) — Ray Bradbury (1950)  
+- [**I Have No Mouth, and I Must Scream**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Ellison%2C%20Harlan/I%20Have%20No%20Mouth%20and%20I%20Must%20Scream_%20Stories) — Harlan Ellison (1967)  
+- [**The Yellow Wallpaper**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Gilman%2C%20Charlotte%20Perkins/Yellow%20Wallpaper%2C%20The) — Charlotte Perkins Gilman (1892)  
+- [**The Last Question**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Asimov%2C%20Isaac/Last%20Question%2C%20The) — Isaac Asimov (1956)  
+- [**The Grownup**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Flynn%2C%20Gillian/Grownup%2C%20The) — Gillian Flynn (2014)  
+- [**The Jaunt**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/King%2C%20Stephen/Jaunt%2C%20The) — Stephen King (1981)  
+- [**A Sound of Thunder**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Bradbury%2C%20Ray/Sound%20of%20Thunder%2C%20A) — Ray Bradbury (1952)
