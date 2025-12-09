@@ -8,3 +8,4 @@
 - **Day 6:** [**The Grownup**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Flynn%2C%20Gillian/Grownup%2C%20The) — Gillian Flynn (2014)  
 - **Day 7:** [**The Jaunt**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/King%2C%20Stephen/Jaunt%2C%20The) — Stephen King (1981)  
 - **Day 8:** [**A Sound of Thunder**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Bradbury%2C%20Ray/Sound%20of%20Thunder%2C%20A) — Ray Bradbury (1952)
+- **Day 9:** [**Where Are You Going, Where Have You Been?**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Oates%2C%20Joyce%20Carol/Where%20Are%20You%20Going) - Joyce Carol Oates (1966)
