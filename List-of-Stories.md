@@ -10,5 +10,6 @@
 - **Day 8:** [**A Sound of Thunder**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Bradbury%2C%20Ray/Sound%20of%20Thunder%2C%20A) — Ray Bradbury (1952)
 - **Day 9:** [**Where Are You Going, Where Have You Been?**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Oates%2C%20Joyce%20Carol/Where%20Are%20You%20Going%2C%20Where%20Have%20You%20Been_) - Joyce Carol Oates (1966)
 - **Day 10:** [**The New York Times At Special Bargain Rates**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/King%2C%20Stephen/New%20York%20Times%20At%20Special%20Bargain%20Rates%2C%20The) - Stephen King (2008)
+- **Day 11:** [**Exhalation**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Chiang%2C%20Ted/Exhalation_%20Stories) - Ted Chiang (2019)
 
 
