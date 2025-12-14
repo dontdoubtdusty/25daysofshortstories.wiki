@@ -12,4 +12,5 @@
 - **Day 10:** [**The New York Times At Special Bargain Rates**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/King%2C%20Stephen/New%20York%20Times%20At%20Special%20Bargain%20Rates%2C%20The) - Stephen King (2008)
 - **Day 11:** [**Exhalation**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Chiang%2C%20Ted/Exhalation_%20Stories) - Ted Chiang (2019)
 - **Day 12:** [**The Black Cat**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Poe%2C%20Edgar%20Allen/Black%20Cat%2C%20The) - Edgar Allen Poe (1843)
+- **Day 13:** [**The Haunter of the Dark**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Lovecraft%2C%20Howard%20Phillips/Haunter%20of%20the%20Dark%2C%20The) - H.P. Lovecraft (1936)
 
