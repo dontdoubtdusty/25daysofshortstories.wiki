@@ -13,4 +13,5 @@
 - **Day 11:** [**Exhalation**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Chiang%2C%20Ted/Exhalation_%20Stories) - Ted Chiang (2019)
 - **Day 12:** [**The Black Cat**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Poe%2C%20Edgar%20Allen/Black%20Cat%2C%20The) - Edgar Allen Poe (1843)
 - **Day 13:** [**The Haunter of the Dark**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Lovecraft%2C%20Howard%20Phillips/Haunter%20of%20the%20Dark%2C%20The) - H.P. Lovecraft (1936)
+- **Day 14:** [**The Body Snatcher**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Stevenson%2C%20Robert%20Louis/Body%20Snatcher%20and%20Other%20Tales%2C%20The) - Robert Louis Stevenson (1884)
 
