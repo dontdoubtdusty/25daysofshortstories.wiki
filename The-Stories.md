@@ -15,3 +15,4 @@
 - **Day 13:** [**The Haunter of the Dark**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Lovecraft%2C%20Howard%20Phillips/Haunter%20of%20the%20Dark%2C%20The) - H.P. Lovecraft (1936)
 - **Day 14:** [**The Body Snatcher**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Stevenson%2C%20Robert%20Louis/Body%20Snatcher%20and%20Other%20Tales%2C%20The) - Robert Louis Stevenson (1884)
 - **Day 15:** [**The Hanging Stranger**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Dick%2C%20Philip%20K_/Hanging%20Stranger%2C%20The) - Phillip K. Dick (1953)
+- **Day 16:** [**Children of the Corn**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/King%2C%20Stephen/Children%20of%20the%20Corn) - Stephen King (1977)
