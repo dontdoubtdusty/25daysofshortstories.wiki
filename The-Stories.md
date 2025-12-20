@@ -16,4 +16,5 @@
 - **Day 14:** [**The Body Snatcher**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Stevenson%2C%20Robert%20Louis/Body%20Snatcher%20and%20Other%20Tales%2C%20The) - Robert Louis Stevenson (1884)
 - **Day 15:** [**The Hanging Stranger**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Dick%2C%20Philip%20K_/Hanging%20Stranger%2C%20The) - Phillip K. Dick (1953)
 - **Day 16:** [**Children of the Corn**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/King%2C%20Stephen/Children%20of%20the%20Corn) - Stephen King (1977)
-- **Day 17:** [**The Tunnel Under the World**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Pohl%2C%20Frederik/Tunnel%20Under%20the%20World%2C%20The) Frederik Pohl (1955)
+- **Day 17:** [**The Tunnel Under the World**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Pohl%2C%20Frederik/Tunnel%20Under%20the%20World%2C%20The) - Frederik Pohl (1955)
+- **Day 18:** [**In The Hills, the Cities**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Barker%2C%20Clive/In%20the%20Hills%2C%20the%20Cities) - Clive Barker (1983)
