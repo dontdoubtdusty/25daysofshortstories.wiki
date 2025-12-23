@@ -21,3 +21,5 @@
 - **Day 19:** [**The Tunnel Under the World**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Pohl%2C%20Frederik/Tunnel%20Under%20the%20World%2C%20The) - Frederik Pohl (1955)
 - **Day 20:** [**In The Hills, the Cities**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Barker%2C%20Clive/In%20the%20Hills%2C%20the%20Cities) - Clive Barker (1983)
 - **Day 21:** [**The Pit and the Pendulum**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Poe%2C%20Edgar%20Allen/Pit%20and%20the%20Pendulum%2C%20The) - Edgar Allen Poe (1842)
+- **Day 22:** [**The Willows**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Blackwood%2C%20Algernon/The%20Willows) - Algernon Blackwood (1907)
+- **Day 23:** [**Bloodchild**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Butler%2C%20Octavia%20E_/Bloodchild) - Octavia E. Butler (1984)
