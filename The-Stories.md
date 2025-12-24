@@ -23,3 +23,4 @@
 - **Day 21:** [**The Pit and the Pendulum**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Poe%2C%20Edgar%20Allen/Pit%20and%20the%20Pendulum%2C%20The) - Edgar Allen Poe (1842)
 - **Day 22:** [**The Willows**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Blackwood%2C%20Algernon/The%20Willows) - Algernon Blackwood (1907)
 - **Day 23:** [**Bloodchild**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Butler%2C%20Octavia%20E_/Bloodchild) - Octavia E. Butler (1984)
+- **Day 24:** [**The Fog Horn**](https://github.com/dontdoubtdusty/25daysofshortstories/tree/main/Bradbury%2C%20Ray/Fog%20Horn%2C%20The) - Ray Bradbury (1951)
